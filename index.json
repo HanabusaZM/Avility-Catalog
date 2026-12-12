@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "packages": [
+    {
+      "id": "Avility_AnalogCRT",
+      "name": "Analog CRT",
+      "version": "1.0.0",
+      "description": "走査線、色にじみ、横揺れを加えるテレビ風フィルタ。CRT、RFテレビ、VHS、グリッチを切り替えられます。",
+      "author": "ずんだ模型部",
+      "license": "NTSCRT の一部を翻案。第三者の著作権表示・MIT ライセンスは同梱スクリプト末尾に記載。",
+      "download": "https://github.com/HanabusaZM/Avility-AnalogCRT/releases/download/v1.0.0/Avility_AnalogCRT_1.0.0.au2pkg.zip",
+      "sha256": "0e519e933744b9ef5d9a1627fac48d118a2721947dbc86e192a347fac1569bf2"
+    }
+  ]
+}
